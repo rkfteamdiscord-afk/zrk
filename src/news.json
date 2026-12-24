@@ -1,0 +1,77 @@
+[
+ {
+  "v": "0.9",
+  "date": "2026-12-24",
+  "jour": "24 décembre 2026",
+  "c": "#6a3df0",
+  "bg": "#1a1040",
+  "full": 1,
+  "title": "La page Jeux, avec son mode performance",
+  "text": [
+   "Une vraie arrivée animée, tes potes Ȥrk et Discord avec leur jeu du moment, les skins du jour et un test de connexion.",
+   "Tu joues&#8239;? L’écran de jeu te donne tes infos, des vidéos, des conseils et des quêtes."
+  ],
+  "img": "n-jeux.webp",
+  "alt": "L’animation d’arrivée de la page Jeux&nbsp;: une voiture à réaction derrière un ballon"
+ },
+ {
+  "v": "0.9",
+  "date": "2026-12-24",
+  "jour": "24 décembre 2026",
+  "c": "#0f8a5f",
+  "bg": "linear-gradient(150deg,#a5efe0,#7fc6ff 60%,#8f86ff)",
+  "title": "L’antivirus Ȥrk et les onglets à gauche",
+  "text": [
+   "Une pastille verte, orange ou rouge à côté de chaque site, et chaque téléchargement vérifié.",
+   "Les onglets passent à gauche. Tu peux les remettre en haut, avec un aperçu en direct."
+  ],
+  "img": "n-vir.webp",
+  "tel": "vir-tel.webp",
+  "alt": "La page Antivirus de Ȥrk"
+ },
+ {
+  "v": "0.8.2",
+  "date": "2026-12-24",
+  "jour": "24 décembre 2026",
+  "c": "#1a4dff",
+  "bg": "linear-gradient(150deg,#8fdcff,#5e8bff 60%,#7a5cff)",
+  "title": "Discord, WhatsApp, Snapchat et Instagram ensemble",
+  "text": [
+   "Tes messageries dans une seule liste, avec tes serveurs Discord à côté des serveurs Ȥrk.",
+   "Et ton Robotmoji&nbsp;: un personnage que tu habilles, pour ton profil et tes stickers."
+  ],
+  "img": "n-robot.webp",
+  "tel": "n-robot-tel.webp",
+  "alt": "L’atelier du Robotmoji dans Ȥrk"
+ },
+ {
+  "v": "0.8",
+  "date": "2026-12-23",
+  "jour": "23 décembre 2026",
+  "c": "#1a4dff",
+  "bg": "linear-gradient(150deg,#8fdcff,#5e8bff 60%,#7a5cff)",
+  "title": "Personnalise Ȥrk en JavaScript et en Python",
+  "text": [
+   "Une carte sur l’accueil, un bouton qui ouvre tous tes sites, des couleurs qui changent avec l’heure. En JavaScript ou en Python, avec six exemples prêts à essayer.",
+   "Ton code tourne dans une boîte fermée&nbsp;: il ne voit ni tes pages ni tes mots de passe."
+  ],
+  "img": "n-code.webp",
+  "tel": "n-code-tel.webp",
+  "alt": "L’éditeur de code de Ȥrk, avec l’aperçu à gauche"
+ },
+ {
+  "v": "0.7.8",
+  "date": "2026-12-23",
+  "jour": "23 décembre 2026",
+  "c": "#d3307f",
+  "bg": "linear-gradient(160deg,#c3dcf9,#d7ecfb)",
+  "full": 1,
+  "title": "Nouvelle animation de lancement, navigateur plus léger",
+  "text": [
+   "Le logo se pose, les capsules montent, et ta page est là. Deux secondes, et un toucher les passe.",
+   "Quand tu ne touches à rien, Ȥrk se repose et ne consomme presque plus rien."
+  ],
+  "img": "n-boot.webp",
+  "alt": "L’animation de lancement&nbsp;: le logo de Ȥrk et des capsules qui montent"
+ }
+]

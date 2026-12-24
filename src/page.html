@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="{{lang}}" data-s="0">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ȥrk, le navigateur new gen</title>
+<meta name="description" content="Ȥrk est un navigateur écrit en Rust, {{mo}} Mo à télécharger, que tu changes entièrement. Gratuit, pour Windows, Linux et Mac.">
+<meta name="theme-color" content="#dfe9ff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ȥrk, le navigateur new gen">
+<meta property="og:description" content="Écrit en Rust, {{mo}} Mo à télécharger, et tu changes tout dedans.">
+{{og}}
+<link rel="icon" href="{{img:logo.svg}}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{img:touch.png}}">
+<link rel="preload" href="{{img:outfit.woff2}}" as="font" type="font/woff2" crossorigin>
+{{css}}
+{{js}}
+</head>
+<body>
+<a class="skip" href="#telecharger">Aller au téléchargement</a>
+
+<div class="wall" aria-hidden="true">{{wall}}<div class="glint"></div><div class="tint t-look"></div><div class="tint t-voix"></div><div class="tint t-jeu"></div><div class="tint t-soc"></div><div class="tint t-nuit"></div></div>
+
+<header class="nav lg">
+  <a class="brand" href="#haut"><img src="{{img:logo.svg}}" width="34" height="34" alt="">Ȥrk</a>
+  <nav aria-label="Dans la page">
+    <a href="#fonctions">Fonctions</a>
+    <a href="#social">Social</a>
+    <a href="#nouveautes">Nouveautés</a>
+  </nav>
+  {{flip}}
+  <a class="chat" href="{{discord}}" target="_blank" rel="noopener noreferrer" data-n="c">{{i:discord}}<span>Discord</span></a>
+  <a class="get" href="#telecharger" data-get tabindex="-1">Télécharger{{beta}}</a>
+</header>
+
+<main id="haut">
+<section class="hero" data-slide="0">
+  <div class="say">
+    <h1><span>Le navigateur</span> <b>new gen</b></h1>
+    <p class="lead">Écrit en Rust, {{mo}}&nbsp;Mo à télécharger. Tu changes tout dedans, et tu discutes avec tes amis sans en sortir.</p>
+    <div class="cta">
+      <a class="btn big" href="#telecharger" data-cta><span class="os" aria-hidden="true">{{i:down}}</span><span data-label>Télécharger Ȥrk</span>{{beta}}</a>
+      <a class="btn lg" href="{{discord}}" target="_blank" rel="noopener noreferrer" data-n="c">{{i:discord}}Rejoindre le Discord</a>
+    </div>
+    <p class="ver" data-ver>Version <b data-v>{{v}}</b>&nbsp;· Windows, Linux et Mac&nbsp;· gratuit</p>
+    <p class="next">{{i:phone}}Bientôt sur iPhone, Android et Meta&nbsp;Quest</p>
+  </div>
+  <div class="scene hero-scene" data-scene aria-hidden="true">{{scene:hero}}</div>
+</section>
+
+<section class="s look" id="fonctions" data-slide="look">
+  <div class="wrap">
+    <div class="head r">
+      <h2>Tout se change,<br>même le décor</h2>
+      <p>Tu touches une fonction et tu vois le résultat tout de suite. Si tu codes, tu pars de zéro en CSS, en JavaScript ou en Python.</p>
+    </div>
+    <div class="desk r">
+      <figure class="win" data-looks>
+        <picture class="show"><source media="(max-width:900px)" srcset="{{img:look-zrk-tel.webp}}" width="900" height="1020"><img src="{{img:look-zrk.webp}}" srcset="{{img:look-zrk-s.webp}} 900w, {{img:look-zrk.webp}} 1800w" sizes="62vw" width="1800" height="1125" loading="lazy" alt="La page d’accueil de Ȥrk avec ses capsules de couleur"></picture>
+      </figure>
+      <div class="picks" role="group" aria-label="Choisir un décor">
+        {{looks}}
+      </div>
+      <div class="code" role="group" aria-label="Exemple de code"><pre>{{code}}</pre></div>
+      <figure class="card-out"><img src="{{img:carte.webp}}" width="640" height="250" loading="lazy" alt="La carte que ce code ajoute sur l’accueil : Noël, encore 2 jours"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="s social" id="social" data-slide="soc">
+  <h2 class="giant" aria-label="Ȥrk Social"><span>Ȥrk</span> <span>Social</span></h2>
+  <div class="scene social-scene" data-scene aria-hidden="true">{{scene:social}}</div>
+  <div class="wrap facts">
+    <div class="r">
+      <p class="lead">Tes serveurs, tes discussions et tes appels, dans le navigateur. Un pseudo et un code suffisent, sans <span class="nw">e-mail</span> ni numéro.</p>
+      <a class="btn big" href="{{discord}}" target="_blank" rel="noopener noreferrer" data-n="c">{{i:discord}}Rejoindre le Discord de Ȥrk</a>
+      <p class="note">Zibo, Nova, Pixel, Mika et Zed sont des personnages écrits par Ȥrk. Dans l’appli, c’est marqué à côté de leur nom.</p>
+    </div>
+    <ul class="lines">
+      <li class="r"><b>Messages privés</b> chiffrés de bout en bout</li>
+      <li class="r"><b>Ton serveur</b> dessiné en CSS, en JavaScript ou en Python</li>
+      <li class="r"><b>Tes bots</b> en JavaScript, en Python, en Rust ou avec des phrases</li>
+      <li class="r"><b>Moments</b> de 24&nbsp;heures, vocaux, groupes et appels vidéo</li>
+      <li class="r"><b>Ton Robotmoji</b>, un personnage que tu habilles de la tête aux pieds</li>
+    </ul>
+  </div>
+</section>
+
+<section class="s disc" id="discord" data-slide="soc">
+  <div class="wrap">
+    <div class="head r">
+      <h2>Ton Discord, mélangé à&nbsp;Ȥrk</h2>
+      <p>Tes serveurs et tes messages privés Discord arrivent dans les listes de Ȥrk, avec WhatsApp, Snapchat et Instagram. Tu réponds, et ça part vraiment sur Discord.</p>
+    </div>
+    <div class="duo r">
+      <figure class="win"><picture><source media="(max-width:900px)" srcset="{{img:mix-tel.webp}}" width="744" height="1050"><img src="{{img:mix.webp}}" srcset="{{img:mix-s.webp}} 900w, {{img:mix.webp}} 1800w" sizes="78vw" width="1800" height="1125" loading="lazy" alt="Ȥrk Social&nbsp;: les discussions Discord, WhatsApp, Snapchat et Instagram dans une seule liste"></picture></figure>
+      <figure class="who"><picture><source media="(max-width:900px)" srcset="{{img:fiche-tel.webp}}" width="900" height="1350"><img src="{{img:fiche.webp}}" width="{{fw}}" height="{{fh}}" loading="lazy" alt="La fiche d’un ami Discord&nbsp;: date de création du compte, rôles, amis et serveurs en commun"></picture></figure>
+    </div>
+    <ul class="lines cols">
+      <li class="r"><b>Une seule liste</b> pour toutes tes messageries</li>
+      <li class="r"><b>Tes serveurs Discord</b> à côté de tes serveurs Ȥrk</li>
+      <li class="r"><b>La fiche des gens</b>&nbsp;: création du compte, badges, rôles, amis en commun</li>
+      <li class="r"><b>À quoi jouent tes potes</b>, dans la page Jeux</li>
+    </ul>
+    <p class="note r">Tu te connectes sur le vrai site de chaque réseau&nbsp;: Ȥrk ne voit jamais ton mot de passe. Les contacts de ces images sont inventés. Ȥrk n’est affilié à aucun de ces réseaux.</p>
+  </div>
+</section>
+
+<section class="s voix" data-slide="voix">
+  <div class="wrap">
+    <h2 class="huge r"><span>Dis «&nbsp;Hey Ȥrk&nbsp;»,<img src="{{img:i-micro.webp}}" width="240" height="240" alt="" loading="lazy"></span> <span>claque deux fois des mains<img src="{{img:i-clap.webp}}" width="240" height="240" alt="" loading="lazy"></span> <span>ou lève la main<img src="{{img:i-main.webp}}" width="240" height="240" alt="" loading="lazy"></span></h2>
+    <div class="two">
+      <p class="r">L’IA répond. L’écoute se fait sur ton appareil&#8239;: rien ne part tant que tu ne l’as pas appelée.</p>
+      <div class="orb" aria-hidden="true"><i></i><i></i><i></i><picture><source media="(prefers-reduced-motion: reduce)" srcset="{{img:orb-1.webp}}"><img src="{{img:orb.webp}}" width="440" height="440" loading="lazy" alt=""></picture></div>
+      <p class="r">Tu en préfères une autre&#8239;? Le répertoire en range 485 par usage, de la discussion à la vidéo. Tu touches, elle s’ouvre.</p>
+    </div>
+    <figure class="win ia r"><picture><source media="(max-width:900px)" srcset="{{img:ia-tel.webp}}" width="1000" height="1140"><img src="{{img:ia.webp}}" srcset="{{img:ia-s.webp}} 900w, {{img:ia.webp}} 1800w" sizes="(max-width:900px) 94vw, 78vw" width="1800" height="900" loading="lazy" alt="Le répertoire des IA dans Ȥrk, rangé par usage"></picture></figure>
+  </div>
+</section>
+
+<section class="s cine" data-slide="nuit">
+  <div class="wrap">
+    <figure class="film r"><picture><source media="(max-width:900px)" srcset="{{img:film-tel.webp}}" width="1000" height="800"><img src="{{img:film.webp}}" srcset="{{img:film-s.webp}} 900w, {{img:film.webp}} 1600w" sizes="(max-width:900px) 100vw, 86vw" width="1600" height="669" loading="lazy" alt="Un film en plein écran dans Ȥrk&nbsp;: Zibo, le petit robot, passe au-dessus d’une planète"></picture></figure>
+    <div class="under">
+      <h2 class="r">Tu lances un film, la salle s’éteint</h2>
+      <p class="r">Ȥrk te propose le mode cinéma dès qu’une vidéo démarre. Les boutons s’effacent et tes messages attendent la fin. Échap rallume tout et te dit qui a écrit.</p>
+    </div>
+  </div>
+</section>
+
+<section class="s jeu" data-slide="jeu">
+  <div class="wrap">
+    <div class="txt">
+      <h2 class="r">Tu joues, Ȥrk se fait tout petit</h2>
+      <p class="r">La page Jeux réunit tes plateformes, tes potes et la boutique de skins du jour. Le mode performance met en pause ce qui ralentit ta partie, sans jamais toucher à ton jeu.</p>
+      <p class="r">Tu lances un jeu&#8239;? Un écran te montre ton PC, à quoi jouent tes potes, des vidéos, des conseils et des quêtes.</p>
+      <p class="logos r">{{brands}}</p>
+    </div>
+    <figure class="win r"><img src="{{img:jeu.webp}}" srcset="{{img:jeu-s.webp}} 900w, {{img:jeu.webp}} 1800w" sizes="(max-width:900px) 94vw, 60vw" width="1800" height="1125" loading="lazy" alt="L’arrivée dans la page Jeux de Ȥrk&nbsp;: trois héros, un bus volant et une voiture dessinés pour Ȥrk"></figure>
+  </div>
+</section>
+
+<section class="s onde" data-slide="voix">
+  <div class="wrap">
+    <h2 class="r">Ta page part dans une mélodie</h2>
+    <div class="air r" data-air>
+      <img class="pc" src="{{img:onde-pc.webp}}" width="1100" height="780" loading="lazy" alt="Un ordinateur avec une page ouverte dans Ȥrk">
+      <button class="play lg" type="button" data-play><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span data-playtext>Écouter la mélodie</span></button>
+      <span class="arcs" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="tel"><img src="{{img:onde-tel.webp}}" width="620" height="960" loading="lazy" alt="Un téléphone avec Ȥrk ouvert"><img class="after" src="{{img:onde-tel2.webp}}" width="620" height="960" loading="lazy" alt=""><b class="here">La page est arrivée</b></span>
+    </div>
+    <p class="r mid">Ȥrk Onde joue un son de quatre secondes. L’autre appareil, avec Ȥrk ouvert, l’entend et ouvre la même page. Pour tes fichiers, Ȥrk Drop les envoie chiffrés, sans compte.</p>
+  </div>
+</section>
+
+<section class="s jeu vir" data-slide="look">
+  <div class="wrap">
+    <div class="txt">
+      <h2 class="r">Un antivirus à côté de l’adresse</h2>
+      <ul class="dots r"><li class="g"><b>Vert</b>rien de suspect</li><li class="o"><b>Orange</b>méfie-toi, l’adresse est bizarre</li><li class="d"><b>Rouge</b>site dangereux, Ȥrk ne l’ouvre pas</li></ul>
+      <p class="r">Chaque fichier est analysé avant que tu puisses l’ouvrir. Un virus part en quarantaine, tu reçois une notification, et l’IA t’explique pourquoi.</p>
+      <p class="r note">Aucun antivirus n’arrête tout&nbsp;: celui de Ȥrk travaille avec celui de ton ordinateur.</p>
+    </div>
+    <figure class="win r"><picture><source media="(max-width:900px)" srcset="{{img:vir-tel.webp}}" width="900" height="1020"><img src="{{img:vir.webp}}" srcset="{{img:vir-s.webp}} 900w, {{img:vir.webp}} 1800w" sizes="60vw" width="1800" height="1125" loading="lazy" alt="La page Antivirus de Ȥrk&nbsp;: vérifier un fichier, un lien ou tout l’ordinateur"></picture></figure>
+  </div>
+</section>
+
+<section class="s sur" data-slide="look">
+  <div class="wrap">
+    <h2 class="r">Un vrai navigateur, sans le poids</h2>
+    <dl class="rows">
+      <div class="r"><dt>Pubs et pisteurs</dt><dd>Bloqués dès le premier lancement.</dd></div>
+      <div class="r"><dt>Mots de passe</dt><dd>Chiffrés sur ton appareil. Tu les importes de Chrome, Edge, Opera&nbsp;GX, Brave, Vivaldi ou Firefox.</dd></div>
+      <div class="r"><dt>Onglets</dt><dd>Ceux que tu ne regardes pas dorment, avec une limite de mémoire que tu choisis.</dd></div>
+      <div class="r"><dt>Compte</dt><dd>Aucun pour naviguer. Ȥrk Social demande un compte gratuit&nbsp;: un pseudo et un code.</dd></div>
+      <div class="r"><dt>Mises à jour</dt><dd>Signées par Ȥrk Team. Un fichier qui vient d’ailleurs est refusé.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="s news" id="nouveautes" data-slide="0">
+  <div class="wrap">
+    <h2 class="r">Ce qui vient d’arriver</h2>
+    <div class="pile">
+{{news}}
+    </div>
+    <p class="more r">{{more}}</p>
+  </div>
+</section>
+
+<section class="s files" id="telecharger" data-slide="0">
+  <div class="wrap">
+    <h2 class="r">Installe Ȥrk</h2>
+    <ul class="list">
+{{files}}
+    </ul>
+    <ul class="soon">
+      <li>{{i:phone}}iPhone<span>Bientôt</span></li>
+      <li>{{i:android}}Android<span>Bientôt</span></li>
+      <li>{{i:vr}}Meta&nbsp;Quest<span>Bientôt</span></li>
+    </ul>
+    <details class="hash">
+      <summary>Vérifier un fichier (SHA-256)</summary>
+      <p>Compare l’empreinte de ton fichier avec celle-ci. Si elle est différente, supprime-le et recommence.</p>
+      <dl>{{hashes}}</dl>
+    </details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="brand"><img src="{{img:logo.svg}}" width="30" height="30" alt="">Ȥrk Team</p>
+    <p>Aucun cookie. Les visites sont comptées sans savoir qui tu es.</p>
+    <a href="{{discord}}" target="_blank" rel="noopener noreferrer" data-n="c">Discord</a>
+  </div>
+  {{haut}}
+</footer>
+
+<dialog class="merci" aria-labelledby="mt">
+  <div class="fly" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="in">
+    <span class="burst" aria-hidden="true">{{burst}}</span><span class="tile" aria-hidden="true"><img src="{{img:logo.svg}}" width="112" height="112" alt=""><i></i></span>
+    <h2 id="mt" data-letters tabindex="-1" autofocus>Merci d’avoir téléchargé Ȥrk</h2>
+    <ol class="steps" data-steps></ol>
+    <p class="again"><a data-again href="#telecharger">Le téléchargement n’a pas démarré&#8239;? Relance-le</a></p>
+    <div class="cta"><a class="btn big" href="{{discord}}" target="_blank" rel="noopener noreferrer" data-n="c">{{i:discord}}Rejoindre le Discord</a><button class="btn lg" type="button" data-close>Fermer</button></div>
+  </div>
+  <div class="gang" aria-hidden="true">{{gang}}</div>
+</dialog>
+<template data-help="windows"><li>Ouvre <b>Zrk-Setup-windows-x64.exe</b> dans tes téléchargements.</li><li>Windows a un doute&#8239;? «&nbsp;Informations complémentaires&nbsp;», puis «&nbsp;Exécuter quand même&nbsp;». Il affiche ce message pour les nouveaux logiciels sans certificat payant.</li><li>Clique sur «&nbsp;Installer&nbsp;».</li></template>
+<template data-help="mac"><li>Ouvre <b>Zrk-macOS-universal.dmg</b> et glisse Ȥrk dans Applications.</li><li>macOS refuse de l’ouvrir&#8239;? Réglages, «&nbsp;Confidentialité et sécurité&nbsp;», puis «&nbsp;Ouvrir quand même&nbsp;».</li></template>
+<template data-help="linux"><li>Rends le fichier exécutable&nbsp;: <code>chmod +x Zrk-linux-x86_64.AppImage</code></li><li>Double-clique dessus.</li></template>
+<template data-help="deb"><li>Dans le dossier du fichier&nbsp;: <code>sudo apt install ./Zrk-linux-amd64.deb</code></li><li>Ouvre Ȥrk depuis tes applications.</li></template>
+<template data-help="rpm"><li>Dans le dossier du fichier&nbsp;: <code>sudo dnf install ./Zrk-linux-x86_64.rpm</code></li><li>Ouvre Ȥrk depuis tes applications.</li></template>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+ "version": "0.9.0",
+ "mac": "0.5.0",
+ "files": {
+  "windows": {
+   "file": "Zrk-Setup-windows-x64.exe",
+   "mo": 10,
+   "sha": "0ef81bcd67cd5504dfc5d33c5617cc7196f91acc8ee5d8c6d63932a849ff8ba7"
+  },
+  "mac": {
+   "file": "Zrk-macOS-universal.dmg",
+   "mo": 12,
+   "sha": "ea9fc56db89ba26b6363f8a93782e91be3c66554e9169aafbfe999e717d26493"
+  },
+  "linux": {
+   "file": "Zrk-linux-x86_64.AppImage",
+   "mo": 90,
+   "sha": "24f4e69daae4b6b7d122b049db9b2892671a1d04a4f4ad44718ad25ac3c2dca2"
+  },
+  "deb": {
+   "file": "Zrk-linux-amd64.deb",
+   "mo": 11,
+   "sha": "ed9f5026778882b3bf34c5e072f866e427a6a4154364940230fcc68795640db7"
+  },
+  "rpm": {
+   "file": "Zrk-linux-x86_64.rpm",
+   "mo": 11,
+   "sha": "7589bb63cca6229ce78ee512ec391d2904a581f263bb8bb0258a79219dcad422"
+  }
+ }
+}

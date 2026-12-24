@@ -1,0 +1,14 @@
+{
+  "name": "zrk-site",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "make": "node build.mjs",
+    "check": "node test/check.mjs"
+  }
+}
