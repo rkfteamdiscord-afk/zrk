@@ -11,7 +11,7 @@ const { transform, build } = need("esbuild");
 import { RULES } from "./server/headers.mjs";
 const at = process.argv.indexOf("--preview"), preview = at > 0, out = preview ? path.resolve(process.argv[at + 1]) : path.join(here, "public");
 const read = (f) => fs.readFileSync(path.join(src, f), "utf8"), json = (f) => JSON.parse(read(f));
-const F = json("files.json"), SITE = (process.env.SITE || json("site.json").address || "").replace(/\/$/, ""), DISCORD = "https://discord.gg/Ezx8tfyySs";
+const F = json("files.json"), SITE = (process.env.SITE || json("site.json").address || "").replace(/\/$/, ""), DISCORD = "https://discord.gg/HrZGms3GdK";
 const RELEASE = "https://github.com/rkfteamdiscord-afk/zrk-browser/releases/latest/download/";
 const base = preview ? "" : "/";
 
